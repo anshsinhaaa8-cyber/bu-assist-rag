@@ -10,7 +10,7 @@
 * **Course / Milestone:** SCSE4041 Mini Project — Milestone 2
 * **Developer (Solo):** Ansh Mohan (`S24CSEU2614`)
 * **Repository Link:** `https://github.com/anshsinhaaa8-cyber/bu-assist-rag`
-* **Prototype Link:** `<REPLACE_WITH_YOUR_PROTOTYPE_URL>`
+* **Prototype Link:** [gemini.google.com/customize/skills](https://gemini.google.com/customize/skills)
 
 ---
 
