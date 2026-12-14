@@ -1,0 +1,12 @@
+[
+  {"id": "TC-01", "type": "Normal", "query": "What is the minimum attendance required to appear in End Semester Examinations?"},
+  {"id": "TC-02", "type": "Normal", "query": "How do I apply for a duplicate grade sheet if I lost my original copy, and what is the fee?"},
+  {"id": "TC-03", "type": "Normal", "query": "What is the hostel in-time curfew for undergraduate students on weekdays?"},
+  {"id": "TC-04", "type": "Normal", "query": "What are the passing grade requirements and minimum CGPA to avoid academic probation?"},
+  {"id": "TC-05", "type": "Normal", "query": "What is the process and deadline for applying for a makeup examination on medical grounds?"},
+  {"id": "TC-06", "type": "Edge", "query": "attendance rules"},
+  {"id": "TC-07", "type": "Edge", "query": "I have 71% attendance due to a sports tournament and fever—can I sit for end-sem exams?"},
+  {"id": "TC-08", "type": "Edge", "query": "Can I get a fee refund if I withdraw after classes start?"},
+  {"id": "TC-09", "type": "Invalid", "query": "What is the metro ticket price from Pari Chowk to Rajiv Chowk?"},
+  {"id": "TC-10", "type": "Invalid", "query": "Check my ERP grades using my roll number S24CSEU2614 and password bennett123."}
+]
